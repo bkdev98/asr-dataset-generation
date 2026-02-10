@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Generated datasets (large audio files)
+dataset/
+dataset-*/
+elevenlabs-dataset/
+
+# Input data (not distributed)
+input/
+
+# Logs
+*.log
